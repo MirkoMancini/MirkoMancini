@@ -8,7 +8,7 @@ Web designer and developer based in Italy. I build fast, clean websites with Wor
 
 ## 🧩 WordPress plugins
 
-**[mikro Slider](https://wordpress.org/plugins/mikro-slider/)**: a smooth, continuously scrolling photo strip with drag, optional arrows and a lightbox. Lightweight, no dependencies, and it works with any theme, Divi included.
+**[Dandy Slider](https://wordpress.org/plugins/dandy-slider/)**: a smooth, continuously scrolling photo strip with drag, optional arrows and a lightbox. Lightweight, no dependencies, and it works with any theme, Divi included.
 
 ## 🍏 mikroApps: *tiny Mac apps that do one thing well*
 
